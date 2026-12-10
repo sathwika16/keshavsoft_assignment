@@ -1,0 +1,38 @@
+{
+  "periods": {
+    "7d": {
+      "metrics": { "sales": 18420, "salesChange": 8.4, "orders": 248, "ordersChange": 5.2, "aov": 74.27, "aovChange": 3.1, "returning": 32, "returningChange": 2.6 },
+      "trend": { "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "sales": [2100, 2480, 2210, 2900, 3120, 2840, 2770], "orders": [29, 34, 31, 39, 43, 38, 34] }
+    },
+    "30d": {
+      "metrics": { "sales": 72840, "salesChange": 12.8, "orders": 986, "ordersChange": 9.3, "aov": 73.87, "aovChange": 3.2, "returning": 38, "returningChange": 4.1 },
+      "trend": { "labels": ["Sep 23", "Sep 27", "Oct 1", "Oct 5", "Oct 9", "Oct 13", "Oct 17", "Oct 21"], "sales": [6200, 7100, 6800, 9450, 8100, 10900, 11500, 12790], "orders": [82, 91, 87, 124, 109, 145, 158, 190] }
+    },
+    "90d": {
+      "metrics": { "sales": 214560, "salesChange": 18.6, "orders": 2914, "ordersChange": 14.2, "aov": 73.6, "aovChange": 3.8, "returning": 41, "returningChange": 5.7 },
+      "trend": { "labels": ["Aug 1", "Aug 12", "Aug 23", "Sep 3", "Sep 14", "Sep 25", "Oct 6", "Oct 17"], "sales": [17800, 21400, 20300, 25600, 24200, 29300, 31700, 34260], "orders": [242, 288, 274, 349, 326, 395, 426, 477] }
+    }
+  },
+  "channels": [
+    { "name": "Online store", "value": 58, "color": "#247b72" },
+    { "name": "Marketplace", "value": 27, "color": "#e5a944" },
+    { "name": "Social", "value": 15, "color": "#df725b" }
+  ],
+  "orders": [
+    { "id": "#10482", "customer": "Maya Chen", "email": "maya.chen@example.com", "date": "Oct 21, 2024", "total": 128.00, "status": "Paid", "channel": "Online" },
+    { "id": "#10481", "customer": "Oliver James", "email": "oliver.j@example.com", "date": "Oct 21, 2024", "total": 64.50, "status": "Pending", "channel": "Marketplace" },
+    { "id": "#10480", "customer": "Amara Okafor", "email": "amara.o@example.com", "date": "Oct 20, 2024", "total": 212.00, "status": "Paid", "channel": "Online" },
+    { "id": "#10479", "customer": "Theo Martin", "email": "theo.m@example.com", "date": "Oct 20, 2024", "total": 48.00, "status": "Refunded", "channel": "Social" },
+    { "id": "#10478", "customer": "Sofia Alvarez", "email": "sofia.a@example.com", "date": "Oct 19, 2024", "total": 96.75, "status": "Paid", "channel": "Online" },
+    { "id": "#10477", "customer": "Noah Williams", "email": "noah.w@example.com", "date": "Oct 19, 2024", "total": 184.00, "status": "Pending", "channel": "Marketplace" },
+    { "id": "#10476", "customer": "Priya Shah", "email": "priya.s@example.com", "date": "Oct 18, 2024", "total": 72.25, "status": "Paid", "channel": "Online" },
+    { "id": "#10475", "customer": "Lucas Bernard", "email": "lucas.b@example.com", "date": "Oct 18, 2024", "total": 39.00, "status": "Paid", "channel": "Social" }
+  ],
+  "products": [
+    { "name": "Everyday carry tote", "sku": "BAG-014", "units": 284, "stock": 18, "color": "product-swatch-terracotta" },
+    { "name": "Stoneware cup set", "sku": "HOME-008", "units": 196, "stock": 42, "color": "product-swatch-sage" },
+    { "name": "Linen market shirt", "sku": "APP-032", "units": 148, "stock": 9, "color": "product-swatch-blue" },
+    { "name": "Field notes journal", "sku": "PPR-006", "units": 112, "stock": 63, "color": "product-swatch-amber" }
+  ],
+  "inventoryHealth": "86% in stock"
+}
